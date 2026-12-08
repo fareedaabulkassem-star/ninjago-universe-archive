@@ -1,1 +1,172 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ninjago Universe Archive</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #101522;
+      color: #f1eee7;
+    }
+    header {
+      padding: 24px 7%;
+      border-bottom: 1px solid #343c4d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .logo { color: #d9bd80; letter-spacing: 2px; }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; }
+    nav a {
+      color: #d6d9e0;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    nav a:hover { color: #e5c887; }
+    .hero {
+      text-align: center;
+      padding: 95px 20px 80px;
+      background: radial-gradient(ellipse, #29344d, #101522 70%);
+    }
+    .hero p {
+      color: #c3c8d2;
+      max-width: 600px;
+      margin: 18px auto;
+      line-height: 1.7;
+    }
+    h1 {
+      color: #e5c887;
+      font-size: clamp(34px, 7vw, 58px);
+      margin: 10px 0;
+    }
+    .eyebrow {
+      letter-spacing: 4px;
+      color: #aebbd0;
+      font-size: 12px;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 13px 24px;
+      border: 1px solid #c6a76c;
+      color: #e5c887;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    main { padding: 55px 7%; }
+    h2 { color: #e5c887; }
+    .intro { color: #bdc4d0; line-height: 1.7; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .card {
+      background: #1b2435;
+      border: 1px solid #39445a;
+      border-radius: 10px;
+      padding: 24px;
+      min-height: 145px;
+    }
+    .card h3 { color: #e5c887; margin-top: 0; }
+    .card p { color: #c0c6d1; line-height: 1.5; }
+    footer {
+      text-align: center;
+      padding: 28px;
+      color: #929bad;
+      border-top: 1px solid #343c4d;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">✦ NINJAGO ARCHIVE</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#registry">Registry</a>
+    <a href="#lore">Lore</a>
+    <a href="#analysis">Analysis</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="eyebrow">THE WORLD OF NINJAGO</div>
+  <h1>Ninjago Universe Archive</h1>
+  <p>
+    Explore the characters, powers, histories, realms,
+    relationships and mysteries of the Ninjago universe.
+    An unofficial fan-made encyclopedia.
+  </p>
+  <a class="button" href="#registry">Explore the Archive</a>
+</section>
+
+<main>
+  <section id="registry">
+    <h2>Explore the Archive</h2>
+    <p class="intro">
+      Discover the people, places, abilities and stories
+      that shape the world of Ninjago.
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <h3>♙ Character Registry</h3>
+        <p>Discover characters, identities, biographies and pictures.</p>
+      </article>
+      <article class="card">
+        <h3>✧ Powers & Abilities</h3>
+        <p>Explore elemental powers, techniques and other abilities.</p>
+      </article>
+      <article class="card" id="analysis">
+        <h3>◈ Character Analysis</h3>
+        <p>Examine personalities, psychology, motivations and development.</p>
+      </article>
+      <article class="card" id="lore">
+        <h3>⌘ History & Stories</h3>
+        <p>Explore the timeline, important events and legends.</p>
+      </article>
+      <article class="card">
+        <h3>♧ Family & Relationships</h3>
+        <p>Discover family trees, connections and character relationships.</p>
+      </article>
+      <article class="card">
+        <h3>✦ The Sixteen Realms</h3>
+        <p>Explore realms, civilizations and communities.</p>
+      </article>
+      <article class="card">
+        <h3>⚔ Weapons & Equipment</h3>
+        <p>Discover legendary weapons, tools and equipment.</p>
+      </article>
+      <article class="card">
+        <h3>☯ Villains & Organizations</h3>
+        <p>Explore enemies, secret societies and organizations.</p>
+      </article>
+      <article class="card">
+        <h3>▣ Ninjago Phone</h3>
+        <p>Open character contacts and explore fictional interactions.</p>
+      </article>
+      <article class="card">
+        <h3>▤ Personal Notes</h3>
+        <p>A future space for private notes and research.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  An unofficial Ninjago fan project. Not affiliated with LEGO.
+  <br>Created by a fan, for fans.
+</footer>
+
+</body>
+</html>
